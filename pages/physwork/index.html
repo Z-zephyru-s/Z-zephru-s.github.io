@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<title>physical works</title>
+		<link rel="stylesheet" href="h_style.css">
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link href="https://fonts.googleapis.com/css2?family=Praise&display=swap" rel="stylesheet">
+		<script src="script.js"></script>
+	</head>
+	<body>
+		<main>
+			<div class="content">
+			<!-- heading -->
+			<div class="heading">
+				<figure id="logo">
+					<img src="../../src/ZzephyrusLogo.png" alt=" ">
+				</figure>
+				<h1 class="title">Zephyrus</h1>
+			</div>
+			</div>
+			<div class="content">
+			<!-- Navigation -->
+				<div class="navigation">
+					<ul class="nav">
+						<li class="navItem">
+						<a href="../../index.html">Home</a>
+						</li>
+						<li class="navItem">
+						<a class="active" href="./index.html">Physical Works</a>
+							<!--- <div class="physSeries">
+								<a href="../series/index.html">Drawing Rituals</a>
+							</div> -->
+						</li>
+						<li class="navItem">
+						<a href="../digwork/index.html">Digital Works</a>
+						</li>
+						<div class="abtCon">
+						<li>
+						<a class="nav2" href="../about/index.html">About</a>
+						</li>
+						</div>
+					</ul>
+				</div>
+				<div class="gallery">
+					<img src="../../src/Series1.jpg" width="200" alt="" class="gallery-item" onclick="openModal('modal1','Series: Measure and Cut | Prompt: Art Nouveau Proximity - Archetypes - The Shapeshifter | 3 x 2.5')">
+					
+					<img src="../../src/Series2.jpg" width="232" class="gallery-item" onclick="openModal('modal2','Series: Measure and Cut | Prompt: CMY(K), RGB - Color Theory | 2.875 x 2.687')">
+					
+					<img src="../../src/Series3.jpg" width="225" class="gallery-item" onclick="openModal('modal3','Series: Measure and Cut | Prompt: Dada Visual Rhythm - Dream | 2.937 x 3.125')">
+					
+					<img src="../../src/Series4.jpg" width="200" class="gallery-item" onclick="openModal('modal4','Series: Measure and Cut | Prompt: Icon/Signifier, Cubism - Self Portrait | 3.125 x 3.812')">
+					
+					<img src="../../src/Series5.jpg" width="228" class="gallery-item" onclick="openModal('modal5','Series: Measure and Cut | Prompt: Abstract/Open composition - Conscious | 2.437 x 2.317')">
+					
+					<img src="../../src/[Anxiety].png" width="200" class="gallery-item" onclick="openModal('modal6','[Anxiety] | Acrylic paint, Oil Pastel, Crayon')">
+					<!-- add click into images & add info underneath hover give more information > Also have drop down for phys work to series work & process stuff-->
+					</div>
+			</div>
+			<!-- pulled from w3school, is the html for the modals -->
+					<div id="modal1" class="modal">
+						<span class="close" onClick="closeModal('modal1')">&times;</span>
+						<img src="../../src/Series1.jpg" width="300" alt="" class="modal-content" class="Series1">
+						<div class="caption"></div>
+					</div>
+					<div id="modal2" class="modal">
+						<span class="close" onClick="closeModal('modal2')">&times;</span>
+						<img src="../../src/Series2.jpg" width="300" alt="test" class="modal-content" class="Series2">
+						<div class="caption">
+						</div>
+					</div>
+					<div id="modal3" class="modal">
+						<span class="close" onClick="closeModal('modal3')">&times;</span>
+						<img src="../../src/Series3.jpg" width="300" alt="test" class="modal-content" class="Series3">
+						<div class="caption"></div>
+					</div>
+					<div id="modal4" class="modal">
+						<span class="close" onClick="closeModal('modal4')">&times;</span>
+						<img src="../../src/Series4.jpg" width="300" alt="test" class="modal-content" class="Series4">
+						<div class="caption"></div>
+					</div>
+					<div id="modal5" class="modal">
+						<span class="close" onClick="closeModal('modal5')">&times;</span>
+						<img src="../../src/Series5.jpg" width="300" alt="test" class="modal-content" class="Series5">
+						<div class="caption"></div>
+					</div>
+			<div id="modal6" class="modal">
+						<span class="close" onClick="closeModal('modal6')">&times;</span>
+						<img src="../../src/[Anxiety].png" width="300" alt="test" class="modal-content" class="img6">
+						<div class="caption"></div>
+					</div>
+		</main>
+	</body>
+	<footer>Site and assets made by me</footer>
+</html>
