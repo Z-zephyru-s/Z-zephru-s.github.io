@@ -59,7 +59,7 @@ main{
 	display:flex;
 }
 
-.navItem a{
+a{
 	text-decoration:none;
 	color: #e5446d;
 	font-weight:bold;
