@@ -1,0 +1,136 @@
+
+#phys {
+	position:relative;
+}
+
+.physSeries {
+	display:none;
+	position:absolute;
+}
+
+#phys:hover .physSeries{
+	display:block;
+}
+@charset "UTF-8";
+/* colors: beige-bg: #f8f4e3; pink-nav: #e5446d; black-active: #2a2b2a; purple-title: #989fce;*/
+
+body{
+	background-color:#f8f4e3;
+}
+
+main{
+	width:100%;
+	min-height:700px;
+	height:100%;
+}
+
+.heading{
+	display:grid;
+	padding-left:30px;
+	padding-top:20px;
+}
+
+#logo{
+	margin:0px;
+	padding-left:20px;
+	margin-bottom:-20px;
+}
+
+.title{
+	font-family: "Praise", cursive;
+	font-weight: 400;
+	font-style: normal;
+	font-size:50px;
+	color:#989fce;
+	margin:0px;
+}
+
+.navigation{
+	justify-self:left;
+	padding-left:-10px;
+	overflow-x:hidden;
+	width:200px;
+	padding-right:150px;
+}
+
+.nav{
+	list-style:none;
+	text-align:left;
+	padding:20px;
+	padding-left:30px;
+	}
+
+.nav a:hover {
+	color:#a77b66;
+}
+.nav a.active{
+	color: #2a2b2a
+}
+
+.content {
+	display:flex;
+	flex-template:column;
+}
+
+.navItem a{
+	text-decoration:none;
+	color: #e5446d;
+	font-weight:bold;
+	font-size:20px;
+}
+
+.navItem{
+	padding-top:15px;
+	width:150px;
+}
+
+.abtCon{
+	color:#2a2b2a;
+	padding-top:15px;
+}
+
+.abtCon a{
+	color:#2a2b2a;
+	text-decoration:none;
+	font-size:20px;
+	font-weight:bold;
+}
+
+.page {
+	justify-content:center;
+	width:80%;
+	margin:auto;
+}
+
+finalImg{
+	justify-items:center;
+	justify-content:center;
+	width:30%;
+	margin:auto;
+}
+
+.finalImg img{
+	justify-self:center;
+}
+
+.prog1{
+	float:right;
+}
+
+.prog2{
+	float:left;
+}
+
+.page p{
+	width:60%;
+}
+
+.process a{
+	text-decoration:none;
+	font-size:18px;
+	font-weight:bold;
+}
+
+footer {
+	color: #2a2b2a;
+}
