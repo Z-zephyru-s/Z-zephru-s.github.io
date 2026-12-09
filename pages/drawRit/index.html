@@ -30,7 +30,7 @@
 					<li class="navItem"><a class="active" href="./index.html">Piece
 							Process</a></li>
 					<li class="navItem"><a href="../digwork/index.html">Digital
-							works</a></li>
+							Works</a></li>
 					<div class="abtCon">
 						<li><a class="nav2" href="../about/index.html">About</a></li>
 					</div>
@@ -41,7 +41,8 @@
 					<div>
 						<figure class="finalImg">
 							<img width="250px" src="../../src/[Anxiety].png"
-								alt="drawing of a person surrounded in black. Figure is colored in black with colored nerves with the heart, stomach, and brain painted with different colored paint splatters. The head has lines and squiggles coming from it.">
+								alt="drawing of a person surrounded in black. Figure is colored in black with colored nerves with the heart, stomach, and brain painted with different colored paint splatters. The head has lines and squiggles coming from it."
+								onclick("openModal('anxietyFinal','Final piece')">
 						</figure>
 					</div>
 					<div>
@@ -70,7 +71,7 @@
 					<h2>Process</h2>
 					<!--note: the text here is unedited -->
 					<figure class="prog1">
-						<img width="200px" src="../../src/AnxietyProc1.jpg" alt="Sketch drawing.">
+						<img width="200px" src="../../src/AnxietyProc1.jpg" alt="Sketch drawing." onclick"openModal('anxietyProc1','Sketch of project')">
 						<figcaption>fig. 1, initial sketch.</figcaption>
 					</figure>
 					<p>The concept for this piece started with an assignment where
@@ -97,12 +98,12 @@
 					</p>
 					<figure class="prog2">
 						<img width="200px" src="../../src/AnxietyProc2.jpg"
-							alt="drawing of a person surrounded in black.">
+							alt="drawing of a person surrounded in black." onclick"openModal('anxietyProc2'.'Midway Point')">
 						<figcaption>fig. 2; sketching out nerves before painting.</figcaption>
 					</figure>
 					<p>
 						I knew I wanted to use color to make the colors of the nerves
-						stand out against the overall black of the piece. In this idea, I
+						stand out against the overall black of the piece. In order to achieve this, I
 						had the idea to make scratch art, where you overlay crayons with
 						black and scratch at it with something sharp, like a toothpick,
 						and it reveals the color underneath. (which you can see another
@@ -126,8 +127,8 @@
 						to dry, I painted the background outside of the body black with
 						acrylic paint. Once the pink was dry, I mixed acrylic paint with
 						water to thin it out and splattered it on and around the different
-						organs. Once this dried, I colored the inside of the outline with
-						various colors of crayons then covered the crayon with a black oil
+						organs. Then, I colored the inside of the outline with
+						various colors of crayons before covering the crayon with a black oil
 						pastel. I then used a new print outline that I traced onto tracing
 						paper and used a dot tool to carefully carve the nerves into the
 						black oil pastel to reveal the colorful crayon underneath. I then
@@ -137,6 +138,21 @@
 				</div>
 			</div>
 		</div>
+		<div id="anxietyProc1" class="modal">
+						<span class="close" onClick="closeModal('anxietyProc1')">&times;</span>
+						<img src="../../src/AnxietyProc1.jpg" width="300" alt="" class="modal-content" class="anxietyProc1">
+						<div class="caption"></div>
+					</div>
+		<div id="anxietyProc2" class="modal">
+						<span class="close" onClick="closeModal('anxietyProc2')">&times;</span>
+						<img src="../../src/AnxietyProc2.jpg" width="300" alt="" class="modal-content" class="anxietyProc2">
+						<div class="caption"></div>
+					</div>
+		<div id="anxietyFinal" class="modal">
+						<span class="close" onClick="closeModal('anxietyFinal')">&times;</span>
+						<img src="../../src/[Anxiety].png" width="300" alt="" class="modal-content" class="anxietyFinal">
+						<div class="caption"></div>
+					</div>
 	</main>
 </body>
 <footer>Site and assets made by me</footer>
